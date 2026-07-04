@@ -1,0 +1,66 @@
+TIBYAN'S GIFT SITE — SETUP
+
+Everything already works and looks right. You just need to drop your own
+files into the two folders below, using these exact names. Nothing else
+needs to change.
+
+FOLDER STRUCTURE
+-----------------
+tibyan-gift/
+├── index.html          (the website — just double-click to open it)
+├── audio/               <- put her songs (MP3) here
+│   ├── ana-wa-layla.mp3
+│   ├── la-titnahad.mp3
+│   ├── zidini-ashqan.mp3
+│   ├── quli-ohiboka.mp3
+│   ├── obart-al-shatt.mp3
+│   ├── ladghat-al-hayya.mp3
+│   ├── hal-endak-shak.mp3
+│   ├── eid-al-ashaq.mp3
+│   ├── tathakkar.mp3
+│   └── la-ya-sadiki.mp3
+└── images/               <- put a photo of her for each song here (JPG)
+    ├── ana-wa-layla.jpg
+    ├── la-titnahad.jpg
+    ├── zidini-ashqan.jpg
+    ├── quli-ohiboka.jpg
+    ├── obart-al-shatt.jpg
+    ├── ladghat-al-hayya.jpg
+    ├── hal-endak-shak.jpg
+    ├── eid-al-ashaq.jpg
+    ├── tathakkar.jpg
+    ├── la-ya-sadiki.jpg
+    └── us.jpg            <- OPTIONAL: a photo of the two of you, shown at the bottom
+
+NEW EXTRAS IN THIS VERSION
+----------------------------
+- A soft "For Tibyan —" fades in when the page opens.
+- A shooting star streaks across the sky every time she taps a star.
+- A hidden 11th star (violet, unlabeled) sits in the chart — it opens a
+  written birthday note about how proud you are of her. Want to tweak
+  the wording further? Open index.html and search for "A message from
+  you to her" to find and edit the text.
+- A "Taurus — May 14th" section under the intro, written for her sign.
+- A small 🔈 button in the bottom-right corner turns on a quiet,
+  generated twinkling sound (no audio file needed for this one).
+
+HOW TO ADD YOUR FILES
+-----------------------
+1. Rename each MP3 you have to match the list above exactly (lowercase,
+   hyphens, .mp3) and place it in the audio/ folder.
+2. Rename each photo the same way and place it in the images/ folder
+   (must be .jpg — if yours are .png or .heic, just re-save/export as .jpg).
+3. That's it. Open index.html in a browser — a star's cover photo and
+   player will appear automatically once its files are in place.
+
+NOTES
+------
+- If a song's audio file is missing, the star still works — the card will
+  just show a small note telling you which file to add, instead of breaking.
+- If a photo is missing, a simple gold star icon shows in its place, so
+  nothing looks broken while you're still gathering images.
+- Don't rename index.html or move it outside the tibyan-gift folder, since
+  it looks for audio/ and images/ right next to itself.
+- To actually give this as a gift: zip the whole "tibyan-gift" folder and
+  send it to her, or upload the folder to Google Drive/Dropbox and share
+  the link — either way she just opens index.html.
